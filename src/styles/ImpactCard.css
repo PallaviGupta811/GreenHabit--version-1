@@ -1,0 +1,53 @@
+.impact-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.impact-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.impact-icon{
+
+font-size:45px;
+
+margin-bottom:15px;
+
+}
+
+.impact-card h3{
+
+color:#1B4332;
+
+margin-bottom:15px;
+
+}
+
+.impact-card h1{
+
+font-size:2.5rem;
+
+color:#2E7D32;
+
+}
+
+.impact-card span{
+
+font-size:18px;
+
+margin-left:5px;
+
+}

@@ -1,0 +1,59 @@
+.how-section{
+    padding:90px 8%;
+    background:var(--card);
+    text-align:center;
+}
+
+.how-section h2{
+    font-size:2.7rem;
+    color:var(--text);
+}
+
+.subtitle{
+    margin:15px auto 60px;
+    color:var(--secondary);
+    max-width:650px;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+}
+
+.step-card{
+    background:#F5F9F6;
+    border-radius:18px;
+    padding:35px 25px;
+    transition:.3s;
+}
+
+.step-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+}
+
+.step-number{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#2E7D32;
+    color:white;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.step-card h3{
+    color:var(--text);
+    margin-bottom:15px;
+}
+
+.step-card p{
+    color:var(--secondary);
+    line-height:1.7;
+}

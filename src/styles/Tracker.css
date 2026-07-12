@@ -1,0 +1,69 @@
+.tracker-container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.tracker-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.progress-bar{
+    width:100%;
+    height:14px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin:25px 0;
+}
+
+.progress-fill{
+    height:100%;
+    background:#2E7D32;
+    transition:.5s;
+}
+
+.tracker-controls{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.tracker-controls input,
+.tracker-controls select{
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.reset-btn{
+    background:#d32f2f;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.reset-btn:hover{
+    background:#b71c1c;
+}
+
+.habits-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.empty-state{
+    text-align:center;
+    padding:50px;
+    color:#777;
+}

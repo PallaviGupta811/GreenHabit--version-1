@@ -1,0 +1,34 @@
+.sdg-section{
+padding:90px 8%;
+background:#E8F5E9;
+display:flex;
+justify-content:center;
+}
+
+.sdg-card{
+max-width:850px;
+background:white;
+padding:50px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.badge{
+background:#2E7D32;
+color:white;
+padding:8px 18px;
+border-radius:25px;
+}
+
+.sdg-card h2{
+margin:25px 0;
+font-size:2.6rem;
+color:#1B4332;
+}
+
+.sdg-card p{
+line-height:1.9;
+color:#555;
+font-size:18px;
+}

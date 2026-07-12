@@ -1,0 +1,24 @@
+.stats{
+padding:80px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+background:white;
+text-align:center;
+}
+
+.stat{
+background:#F5F9F6;
+padding:40px;
+border-radius:18px;
+}
+
+.stat h1{
+color:#2E7D32;
+font-size:3rem;
+}
+
+.stat p{
+margin-top:10px;
+color:#555;
+}
